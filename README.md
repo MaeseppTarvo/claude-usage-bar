@@ -63,6 +63,17 @@ Keep in mind:
 
 If you'd rather not, turn off **Also check claude.ai usage** in the menu and it'll only use the statusline.
 
+## Troubleshooting
+
+**The menu bar shows `✳︎ –`**
+Claude Code only reports usage after its first response in a session. Send it any message and the numbers show up within a few seconds.
+
+**Notifications show the Script Editor icon**
+Notifications are turned off for the app, so it falls back to AppleScript. Turn on "Allow notifications" for Claude Usage Bar in System Settings → Notifications, or click the warning in the menu.
+
+**"API rate limited" in the menu**
+The usage endpoint sometimes locks you out for up to an hour. The app waits it out by itself, and the statusline data keeps working in the meantime.
+
 ## Project layout
 
 ```
